@@ -1,0 +1,7 @@
+com\example\order\domain\OrderCancelled.class
+com\example\order\domain\OrderEvent.class
+com\example\order\domain\OrderLine.class
+com\example\order\domain\OrderState.class
+com\example\order\domain\PaymentRecorded.class
+com\example\order\domain\Order.class
+com\example\order\domain\OrderConfirmed.class
